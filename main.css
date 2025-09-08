@@ -1,0 +1,166 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+input, select{
+    padding: 5px;
+    margin: 5px;
+}
+button{
+    width: 90px;
+    background-color: rgb(119, 119, 255);
+    border: none;
+    border-radius: 5px;
+    color: #ffffff;
+    padding: 7px;
+}
+header{
+    padding: 15px;
+    box-shadow: 0px 0px 8px 0px #999999;
+}
+h3, p{
+    padding: 6px;
+    z-index: -2;
+}
+footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 195px;
+    margin: 0 auto;
+}
+
+
+body{
+    background-color: #ffffff;
+    color: rgb(56, 56, 56);
+}
+
+main{
+    margin: 50px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+
+.child{
+    flex: 0 0 auto ;
+    
+    margin: 35px 10px;
+    height: 100%;
+    z-index: 5;
+
+    background-color: aliceblue;
+    color: black;
+
+     width: 365px;
+     box-shadow: 0px 3px 4px 0px #c5c5c5;
+     height: 100%;
+}
+
+
+.child img{
+    z-index: -2;
+   width: 100%;
+   height: 180px;
+}
+
+#page{
+    margin: 10px;
+}
+
+#page span{
+    padding: 8px;
+    margin: 5px;
+    width: 100px;
+    height: 100px;
+}
+
+
+
+.wrapper-pageGame{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    align-items: start;
+}
+
+.game-info{
+    margin: 0 2%;
+    color: rgba(0, 0, 0, 0.733);
+    width: 60%;
+}
+.directionGame{
+    margin: 20px 2%;
+    width: 90%;
+}
+
+.titleGame{
+    font-size: 70px;
+    padding: 40px 0;
+}
+.header-geme{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.video{
+     display: flex;
+    width:400px;
+    flex-flow: row wrap;
+    justify-content: center;
+
+}
+.video img{
+    padding: 5px;
+    display: flex;
+    justify-content: center;
+    height: 100px;
+
+}
+
+.backBtn{
+    margin: 10px;
+    height: 50px;
+    width: 100px;
+}
+
+
+
+
+.preloader {
+    display: flex;
+    flex: 0 0 3;
+    margin: 35px 45px;
+   
+    
+  }
+  
+  .preloader__image {
+    position: relative;
+    left:43%;
+    width: 30px;
+    height: 200px;
+    
+    text-align: center;
+    animation: preloader-rotate 2s infinite linear;
+  }
+  
+  @keyframes preloader-rotate {
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+  
+  .loaded_hiding .preloader {
+    transition: 0.3s opacity;
+    opacity: 0;
+  }
+  
+  .loaded .preloader {
+     display: none; 
+  }
